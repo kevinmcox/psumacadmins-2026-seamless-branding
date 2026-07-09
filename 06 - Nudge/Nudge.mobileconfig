@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadDisplayName</key>
+	<string>Nudge</string>
+	<key>PayloadIdentifier</key>
+	<string>com.example.profile.Nudge</string>
+	<key>PayloadUUID</key>
+	<string>07BE2981-63F4-44CA-9283-C68A854CE666</string>
+	<key>PayloadDescription</key>
+	<string>Nudge configuration.</string>
+	<key>PayloadOrganization</key>
+	<string>Acme, Inc.</string>
+	<key>PayloadRemovalDisallowed</key>
+	<true/>
+	<key>PayloadScope</key>
+	<string>System</string>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+	<key>TargetDeviceType</key>
+	<integer>5</integer>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>PayloadType</key>
+			<string>com.github.macadmins.Nudge</string>
+			<key>PayloadDisplayName</key>
+			<string>Nudge (v1)</string>
+			<key>PayloadIdentifier</key>
+			<string>com.example.profile.Nudge</string>
+			<key>PayloadUUID</key>
+			<string>7E402F2C-DBA8-48FD-821A-6A0E1C2A211F</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>optionalFeatures</key>
+			<dict>
+				<key>attemptToFetchMajorUpgrade</key>
+				<false/>
+				<key>disableSoftwareUpdateWorkflow</key>
+				<true/>
+				<key>enforceMinorUpdates</key>
+				<true/>
+			</dict>
+			<key>osVersionRequirements</key>
+			<array>
+				<dict>
+					<key>aboutUpdateURL</key>
+					<string>https://support.apple.com/en-us/127595</string>
+					<key>majorUpgradeAppPath</key>
+					<string>/System/Library/CoreServices/Software Update.app</string>
+					<key>requiredInstallationDate</key>
+					<string>2026-07-09T12:00:00</string>
+					<key>requiredMinimumOSVersion</key>
+					<string>26.5.2</string>
+					<key>targetedOSVersionsRule</key>
+					<string>default</string>
+				</dict>
+			</array>
+			<key>userInterface</key>
+			<dict>
+				<key>fallbackLanguage</key>
+				<string>en</string>
+				<key>forceFallbackLanguage</key>
+				<false/>
+				<key>forceScreenShotIcon</key>
+				<false/>
+				<key>iconDarkPath</key>
+				<string>/Library/Acme/logos/Brand-darkmode.png</string>
+				<key>iconLightPath</key>
+				<string>/Library/Acme/logos/Brand-lightmode.png</string>
+				<key>simpleMode</key>
+				<false/>
+				<key>singleQuitButton</key>
+				<false/>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>

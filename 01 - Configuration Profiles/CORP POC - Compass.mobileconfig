@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadDisplayName</key>
+	<string>CORP POC: Compass</string>
+	<key>PayloadIdentifier</key>
+	<string>com.example.profile.poc.compass</string>
+	<key>PayloadUUID</key>
+	<string>455D7040-0ACB-4647-A6E7-51FD3BF0A6F4</string>
+	<key>PayloadDescription</key>
+	<string>Adds this Mac to the CORP POC: compass-portal-beta</string>
+	<key>PayloadOrganization</key>
+	<string>Corp</string>
+	<key>PayloadRemovalDisallowed</key>
+	<true/>
+	<key>PayloadScope</key>
+	<string>System</string>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+	<key>TargetDeviceType</key>
+	<integer>5</integer>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>PayloadType</key>
+			<string>com.example.pocs</string>
+			<key>PayloadDisplayName</key>
+			<string>POC: Compass (v1)</string>
+			<key>PayloadIdentifier</key>
+			<string>com.example.profile.poc.compass</string>
+			<key>PayloadUUID</key>
+			<string>1F9C8FE3-3D0E-473B-B1BB-7611FDD43977</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>compass-portal-beta</key>
+			<true/>
+		</dict>
+	</array>
+</dict>
+</plist>

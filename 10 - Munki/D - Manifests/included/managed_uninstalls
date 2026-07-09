@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>managed_uninstalls</key>
+	<array>
+		<string>AnyDesk</string>
+		<string>Brave</string>
+		<string>PretendCoEndpointCollector</string>
+		<string>TeamViewerQS</string>
+		<string>Transmission</string>
+		<string>VNCViewer</string>
+	</array>
+</dict>
+</plist>

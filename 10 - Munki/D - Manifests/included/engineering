@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>default_installs</key>
+	<array>
+		<string>OrbStack</string>
+		<string>Tailscale</string>
+		<string>VisualStudioCode</string>
+	</array>
+	<key>featured_items</key>
+	<array>
+		<string>AndroidStudio</string>
+		<string>Bazelisk</string>
+		<string>GitHubCLI</string>
+		<string>IntelliJ</string>
+		<string>Postman</string>
+		<string>PyCharm</string>
+	</array>
+</dict>
+</plist>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadDisplayName</key>
+	<string>Managed Software Center</string>
+	<key>PayloadIdentifier</key>
+	<string>com.example.profile.ManagedSoftwareCenter</string>
+	<key>PayloadUUID</key>
+	<string>BFA327CD-D67E-4404-94AD-FED7DA3CDC4C</string>
+	<key>PayloadDescription</key>
+	<string>Managed Software Center configuration.</string>
+	<key>PayloadOrganization</key>
+	<string>Acme, Inc.</string>
+	<key>PayloadRemovalDisallowed</key>
+	<true/>
+	<key>PayloadScope</key>
+	<string>System</string>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>PayloadType</key>
+			<string>ManagedInstalls</string>
+			<key>PayloadDisplayName</key>
+			<string>Managed Software Center (v1)</string>
+			<key>PayloadIdentifier</key>
+			<string>com.example.profile.ManagedSoftwareCenter</string>
+			<key>PayloadUUID</key>
+			<string>D2FE1520-5B85-4F86-A063-00986F5EA69E</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>SoftwareRepoURL</key>
+			<string>https://munki.example.com</string>
+			<key>DownloadRetries</key>
+			<integer>3</integer>
+			<key>DownloadRetrySleepSeconds</key>
+			<integer>10</integer>
+			<key>HelpURL</key>
+			<string>https://support.example.com</string>
+			<key>IgnoreSystemProxies</key>
+			<true/>
+			<key>MSCOfferToQuitBlockingApps</key>
+			<true/>
+			<key>MSCOfferToForceQuitBlockingApps</key>
+			<true/>
+			<key>MSCOfferToUpdateOthers</key>
+			<false/>
+		</dict>
+	</array>
+</dict>
+</plist>

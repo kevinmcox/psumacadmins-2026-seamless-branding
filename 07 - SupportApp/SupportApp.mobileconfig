@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadDisplayName</key>
+	<string>Support App</string>
+	<key>PayloadIdentifier</key>
+	<string>com.example.profile.SupportApp</string>
+	<key>PayloadUUID</key>
+	<string>4387A9DE-AEF7-44EC-BF41-7DC19A4654AE</string>
+	<key>PayloadDescription</key>
+	<string>IT Support App configuration</string>
+	<key>PayloadOrganization</key>
+	<string>Acme, Inc.</string>
+	<key>PayloadRemovalDisallowed</key>
+	<true/>
+	<key>PayloadScope</key>
+	<string>System</string>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+	<key>TargetDeviceType</key>
+	<integer>5</integer>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>PayloadType</key>
+			<string>nl.root3.support</string>
+			<key>PayloadDisplayName</key>
+			<string>Support App (v1)</string>
+			<key>PayloadIdentifier</key>
+			<string>com.example.profile.SupportApp</string>
+			<key>PayloadUUID</key>
+			<string>76FBD785-C96D-456A-BDF1-16267354ABD6</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>DisableConfiguratorMode</key>
+			<true/>
+			<key>DisablePrivilegedHelperTool</key>
+			<true/>
+			<key>ErrorMessage</key>
+			<string>Please contact Global IT on Slack.</string>
+			<key>FooterText</key>
+			<string>Maintained with &amp;hearts; by Global IT</string>
+			<key>Logo</key>
+			<string>/Library/Application Support/SupportApp/Logo-lightmode.png</string>
+			<key>LogoDarkMode</key>
+			<string>/Library/Application Support/SupportApp/Logo-darkmode.png</string>
+			<key>NotificationIcon</key>
+			<string>/Library/Application Support/SupportApp/Icon.png</string>
+			<key>StatusBarIcon</key>
+			<string>/Library/Application Support/SupportApp/Icon.png</string>
+			<key>StatusBarIconAllowsColor</key>
+			<false/>
+			<key>StatusBarIconNotifierEnabled</key>
+			<true/>
+			<key>OpenAtLogin</key>
+			<true/>
+			<key>ShowWelcomeScreen</key>
+			<true/>
+			<key>StorageLimit</key>
+			<integer>80</integer>
+			<key>Title</key>
+			<string>Global IT Support</string>
+			<key>UptimeDaysLimit</key>
+			<integer>14</integer>
+		</dict>
+	</array>
+</dict>
+</plist>

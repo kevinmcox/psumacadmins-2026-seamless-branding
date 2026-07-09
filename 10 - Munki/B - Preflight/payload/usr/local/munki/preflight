@@ -1,0 +1,86 @@
+#!/bin/sh
+
+privatePlist="/private/var/root/Library/Preferences/ManagedInstalls.plist"
+libraryPlist="/Library/Preferences/ManagedInstalls.plist"
+
+# Shared base configs. Only rewrite (and log) values that have actually drifted,
+# so a normal run is silent and only a correction shows up in the Munki log.
+checkIgnoreSystemProxies="$(/usr/bin/defaults read "${privatePlist}" IgnoreSystemProxies 2>/dev/null)"
+if [ "${checkIgnoreSystemProxies}" != "1" ]; then
+	echo "IgnoreSystemProxies was set incorrectly, fixing"
+	/usr/bin/defaults write "${privatePlist}" IgnoreSystemProxies -bool true
+fi
+
+checkSoftwareRepoURL="$(/usr/bin/defaults read "${privatePlist}" SoftwareRepoURL 2>/dev/null)"
+if [ "${checkSoftwareRepoURL}" != "https://munki.example.com" ]; then
+	echo "SoftwareRepoURL was set incorrectly, fixing"
+	/usr/bin/defaults write "${privatePlist}" SoftwareRepoURL 'https://munki.example.com'
+fi
+
+checkHelpURL="$(/usr/bin/defaults read "${libraryPlist}" HelpURL 2>/dev/null)"
+if [ "${checkHelpURL}" != "https://support.example.com" ]; then
+	echo "HelpURL was set incorrectly, fixing"
+	/usr/bin/defaults write "${libraryPlist}" HelpURL 'https://support.example.com'
+fi
+
+# ClientIdentifier (manifest)
+# Clear anything that isn't empty/testing/development so the device falls back to
+# default manifest resolution.
+checkClientIdentifier="$(/usr/bin/defaults read "${privatePlist}" ClientIdentifier 2>/dev/null)"
+case "${checkClientIdentifier}" in
+	"" | testing | development )
+		# valid -> leave as-is
+		;;
+	* )
+		echo "ClientIdentifier was set incorrectly: ${checkClientIdentifier}, clearing"
+		/usr/bin/defaults delete "${privatePlist}" ClientIdentifier
+		;;
+esac
+
+# Managed Preference function
+get_managed_pref() {
+	# $1: domain, $2: key — returns value on stdout (or empty)
+	value="$(/usr/bin/osascript -l JavaScript 2>/dev/null <<EndOfScript
+ObjC.import('Foundation');
+var v = $.NSUserDefaults.alloc.initWithSuiteName('$1').objectForKey('$2');
+v = ObjC.unwrap(v);
+(v !== null && v !== undefined) ? String(v) : '';
+EndOfScript
+	)"
+	[ -z "${value}" ] && value="$(/usr/bin/defaults read "/Library/Managed Preferences/$1.plist" "$2" 2>/dev/null)"
+	printf '%s' "${value}"
+}
+
+# ClientResourcesFilename (branding)
+# clientResourcesName() computes the archive this Mac should have
+clientResourcesName() {
+	case "$1" in
+		# development is one shared archive, no brand/team lookup needed
+		development ) echo "development"; return ;;
+		testing )     catalog="testing" ;;
+		# empty or legacy ClientIdentifier means production
+		* )           catalog="production" ;;
+	esac
+	identity="$(get_managed_pref 'com.example.team' 'Team')"
+	# it-cpe only has development branding, so on other catalogs use the brand
+	[ "${identity}" = "it-cpe" ] && identity=""
+	# If team is empty, check the brand
+	[ -z "${identity}" ] && identity="$(get_managed_pref 'com.example.brand' 'Brand')"
+	# No brand/team identity detected so return empty and use site_default.zip
+	[ -z "${identity}" ] && { echo ""; return; }
+	echo "${identity}-${catalog}"
+}
+
+# Re-read the identifier (cleared above if it was invalid) and write the matching
+# archive, or remove the key so Munki falls back to site_default.zip.
+effectiveIdentifier="$(/usr/bin/defaults read "${privatePlist}" ClientIdentifier 2>/dev/null)"
+desiredResources="$(clientResourcesName "${effectiveIdentifier}")"
+currentResources="$(/usr/bin/defaults read "${privatePlist}" ClientResourcesFilename 2>/dev/null)"
+if [ "${currentResources}" != "${desiredResources}" ]; then
+	echo "ClientResourcesFilename was set incorrectly: '${currentResources}' (want '${desiredResources}'), fixing"
+	if [ -n "${desiredResources}" ]; then
+		/usr/bin/defaults write "${privatePlist}" ClientResourcesFilename "${desiredResources}"
+	else
+		/usr/bin/defaults delete "${privatePlist}" ClientResourcesFilename 2>/dev/null
+	fi
+fi

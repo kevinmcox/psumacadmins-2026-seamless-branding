@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadDisplayName</key>
+	<string>CORP Country</string>
+	<key>PayloadIdentifier</key>
+	<string>com.example.country.united-states</string>
+	<key>PayloadUUID</key>
+	<string>25178816-6DD0-4161-9FFF-FC8E6C5CFCCA</string>
+	<key>PayloadDescription</key>
+	<string>Sets the CORP country as: United States</string>
+	<key>PayloadOrganization</key>
+	<string>Corp</string>
+	<key>PayloadRemovalDisallowed</key>
+	<true/>
+	<key>PayloadScope</key>
+	<string>System</string>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+	<key>TargetDeviceType</key>
+	<integer>5</integer>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>PayloadType</key>
+			<string>com.example.country</string>
+			<key>PayloadDisplayName</key>
+			<string>Country: United States (v1)</string>
+			<key>PayloadIdentifier</key>
+			<string>com.example.country.united-states</string>
+			<key>PayloadUUID</key>
+			<string>08F2D477-9645-4FEB-9E88-86D8924C0351</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>Country</key>
+			<string>US</string>
+		</dict>
+	</array>
+</dict>
+</plist>

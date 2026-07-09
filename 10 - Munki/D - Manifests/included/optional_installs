@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>conditional_items</key>
+	<array>
+		<dict>
+			<key>condition</key>
+			<string>catalogs CONTAINS "testing"</string>
+			<key>optional_installs</key>
+			<array>
+				<string>macOS-Beta</string>
+			</array>
+		</dict>
+	</array>
+	<key>optional_installs</key>
+	<array>
+		<string>1Password</string>
+		<string>BBEdit</string>
+		<string>BrandReset</string>
+		<string>ChatGPT</string>
+		<string>GitHubCLI</string>
+		<string>Rectangle</string>
+		<string>Slack</string>
+		<string>TextExpander</string>
+		<string>Zoom</string>
+	</array>
+</dict>
+</plist>

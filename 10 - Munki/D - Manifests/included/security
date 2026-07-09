@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>default_installs</key>
+	<array>
+		<string>Tailscale</string>
+	</array>
+	<key>featured_items</key>
+	<array>
+		<string>1Password</string>
+		<string>BBEdit</string>
+		<string>GitHubCLI</string>
+		<string>SuspiciousPackage</string>
+	</array>
+	<key>optional_installs</key>
+	<array>
+		<string>Mactracker</string>
+		<string>Mist</string>
+		<string>Tart</string>
+		<string>TextExpander</string>
+	</array>
+</dict>
+</plist>

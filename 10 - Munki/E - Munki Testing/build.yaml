@@ -1,0 +1,9 @@
+pkg_version: "3.0"
+displayname: "Early Adopter"
+description: "Recieve software updates in Managed Software Center before most of the company. Please report any issues that might require IT to hold back a new version to #ask-it."
+category: "Self-Service"
+icon: "ManagedSoftwareCenter-testing.png"
+catalog: "import"
+minimum_os_version: "10.5"
+unattended_install: true
+unattended_uninstall: true

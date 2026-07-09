@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>featured_items</key>
+	<array>
+		<string>OrbStack</string>
+	</array>
+	<key>managed_installs</key>
+	<array>
+		<string>CrowdStrikeFalcon</string>
+		<string>Netskope</string>
+		<string>ChromeUserPolicyRemediation</string>
+	</array>
+	<key>managed_uninstalls</key>
+	<array>
+		<string>OldToolRemoval</string>
+	</array>
+	<key>managed_updates</key>
+	<array>
+		<string>Docker</string>
+	</array>
+	<key>optional_installs</key>
+	<array>
+		<string>DisplayLinkManager</string>
+		<string>Docker</string>
+		<string>NetskopeSSLInterceptionRemediation</string>
+		<string>Printer-Globex-HQ</string>
+		<string>Printer-Globex-Paris</string>
+	</array>
+</dict>
+</plist>

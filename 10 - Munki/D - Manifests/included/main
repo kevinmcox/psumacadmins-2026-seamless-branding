@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>included_manifests</key>
+	<array>
+		<string>included/default_installs</string>
+		<string>included/featured_items</string>
+		<string>included/managed_installs</string>
+		<string>included/managed_uninstalls</string>
+		<string>included/managed_updates</string>
+		<string>included/optional_installs</string>
+	</array>
+	<key>conditional_items</key>
+	<array>
+		<dict>
+			<key>condition</key>
+			<string>CORP_Brand == "Acme"</string>
+			<key>included_manifests</key>
+			<array>
+				<string>included/Acme</string>
+			</array>
+		</dict>
+		<dict>
+			<key>condition</key>
+			<string>CORP_Brand == "Initech"</string>
+			<key>included_manifests</key>
+			<array>
+				<string>included/Initech</string>
+			</array>
+		</dict>
+		<dict>
+			<key>condition</key>
+			<string>CORP_Brand == "Globex"</string>
+			<key>included_manifests</key>
+			<array>
+				<string>included/Globex</string>
+			</array>
+		</dict>
+		<dict>
+			<key>condition</key>
+			<string>CORP_Team == "engineering"</string>
+			<key>included_manifests</key>
+			<array>
+				<string>included/engineering</string>
+			</array>
+		</dict>
+		<dict>
+			<key>condition</key>
+			<string>CORP_Team == "it"</string>
+			<key>included_manifests</key>
+			<array>
+				<string>included/it</string>
+			</array>
+		</dict>
+		<dict>
+			<key>condition</key>
+			<string>CORP_Team == "security"</string>
+			<key>included_manifests</key>
+			<array>
+				<string>included/security</string>
+			</array>
+		</dict>
+		<dict>
+			<key>condition</key>
+			<string>CORP_POCs CONTAINS "compass-portal-beta"</string>
+			<key>managed_installs</key>
+			<array>
+				<string>compass-portal-beta</string>
+			</array>
+		</dict>
+		<dict>
+			<key>condition</key>
+			<string>NOT (CORP_POCs CONTAINS "compass-portal-beta")</string>
+			<key>managed_uninstalls</key>
+			<array>
+				<string>compass-portal-beta</string>
+			</array>
+		</dict>
+	</array>
+</dict>
+</plist>

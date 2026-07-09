@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadDisplayName</key>
+	<string>CORP Team</string>
+	<key>PayloadIdentifier</key>
+	<string>com.example.team.it</string>
+	<key>PayloadUUID</key>
+	<string>BDD7A14C-74A7-4051-8C1F-22903195F0CA</string>
+	<key>PayloadDescription</key>
+	<string>Sets the CORP team as: it</string>
+	<key>PayloadOrganization</key>
+	<string>Corp</string>
+	<key>PayloadRemovalDisallowed</key>
+	<true/>
+	<key>PayloadScope</key>
+	<string>System</string>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+	<key>TargetDeviceType</key>
+	<integer>5</integer>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>PayloadType</key>
+			<string>com.example.team</string>
+			<key>PayloadDisplayName</key>
+			<string>Team: IT (v1)</string>
+			<key>PayloadIdentifier</key>
+			<string>com.example.team.it</string>
+			<key>PayloadUUID</key>
+			<string>D7857CD9-A0E4-4136-B110-65A610BEB104</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>Team</key>
+			<string>it</string>
+		</dict>
+	</array>
+</dict>
+</plist>

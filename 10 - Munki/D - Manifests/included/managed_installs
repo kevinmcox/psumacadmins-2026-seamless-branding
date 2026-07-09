@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>managed_installs</key>
+	<array>
+		<string>BrandingLogos</string>
+		<string>BrandingWallpapers</string>
+		<string>GoogleChrome</string>
+		<string>Nudge</string>
+		<string>Santa</string>
+		<string>SupportApp</string>
+	</array>
+	<key>conditional_items</key>
+	<array>
+		<dict>
+			<key>condition</key>
+			<string>NOT (CORP_Country IN {"FI", "IT"})</string>
+			<key>managed_installs</key>
+			<array>
+				<string>PretendCoSoftware</string>
+			</array>
+		</dict>
+		<dict>
+			<key>condition</key>
+			<string>CORP_Country IN {"FI", "IT"}</string>
+			<key>managed_uninstalls</key>
+			<array>
+				<string>PretendCoSoftware</string>
+			</array>
+		</dict>
+	</array>
+</dict>
+</plist>
